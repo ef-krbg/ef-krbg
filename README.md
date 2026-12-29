@@ -38,6 +38,16 @@
 </p>
 </div>
 
+### My projects
+<div>
+    <p align="left">
+  <a href="https://ef-krbg.github.io/lacumexple/"><img src="./assets/projects/lacumexple.png" alt="Lacumexple" title="Lacumexple" width="50" height="50"/></a>
+  <a href="https://ef-krbg.github.io/EMDb/"><img src="./assets/projects/emdb.png" alt="EMDb" title="EMDb" width="50" height="50"/></a>
+  <a href="https://ef-krbg.github.io/innovationslabor/"><img src="./assets/projects/innovationslabor.png" alt="Innovationslabor" title="Innovationslabor" width="50" height="50"/></a>
+  <a href="https://ef-krbg.github.io/wetter/"><img src="./assets/projects/wetter.png" alt="WetterApp" title="WetterApp" width="50" height="50"/></a>
+  <a href="https://ef-krbg.github.io/qrcodemaker/"><img src="./assets/projects/qrcodemaker.png" alt="QR Code Maker" title="QR Code Maker" width="50" height="50"/></a>
+</p>
+</div>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=footer" alt="footer"/>
 
