@@ -41,6 +41,7 @@
 ### My projects
 <div>
     <p align="left">
+  <a href="https://ef-krbg.github.io/thelasthearth/"><img src="./assets/projects/thelasthearth.png" alt="TheLastHearth" title="TheLastHearth" width="50" height="50"/></a>
   <a href="https://ef-krbg.github.io/lacumexple/"><img src="./assets/projects/lacumexple.png" alt="Lacumexple" title="Lacumexple" width="50" height="50"/></a>
   <a href="https://ef-krbg.github.io/EMDb/"><img src="./assets/projects/emdb.png" alt="EMDb" title="EMDb" width="50" height="50"/></a>
   <a href="https://ef-krbg.github.io/innovationslabor/"><img src="./assets/projects/innovationslabor.png" alt="Innovationslabor" title="Innovationslabor" width="50" height="50"/></a>
